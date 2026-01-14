@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kristel P. Arances | Personal Website</title>
+<style>
+body{margin:0;font-family:'Segoe UI',sans-serif;background:#fff0f5;color:#333;}
+nav{background:#d81b60;padding:15px;text-align:center;}
+nav a{color:white;text-decoration:none;margin:0 15px;font-weight:bold;cursor:pointer;}
+nav a:hover{text-decoration:underline;}
+.container{max-width:900px;margin:auto;padding:40px 20px;}
+.card{background:#fce4ec;border-radius:10px;padding:25px;box-shadow:0 4px 10px rgba(0,0,0,0.1);margin-bottom:40px;}
+h1,h2{color:#d81b60;}
+.motto{text-align:center;font-style:italic;color:#880e4f;font-size:18px;}
+.pics{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:15px;}
+.pics img{border-radius:10px;object-fit:cover;}
+#about .pics img:nth-child(1){width:250px;height:150px;}
+#about .pics img:nth-child(2){width:150px;height:150px;}
+#about .pics img:nth-child(3){width:200px;height:150px;}
+#about .pics img:nth-child(4){width:120px;height:150px;}
+#about .pics img:nth-child(5){width:180px;height:150px;}
+#about .pics img:nth-child(6){width:220px;height:150px;}
+
+#family .pics img{width:200px;height:150px;}
+#house .pics img{width:300px;height:200px;}
+
+.pets-list{margin-top:20px;}
+.pets-list li{margin-bottom:8px;}
+footer{background:#d81b60;color:white;text-align:center;padding:15px;}
+</style>
+</head>
+<body>
+
+<nav>
+<a onclick="showPage('about')">About Me</a>
+<a onclick="showPage('family')">Family</a>
+<a onclick="showPage('house')">House & Pets</a>
+</nav>
+
+<div class="container">
+
+<!-- ABOUT ME -->
+<div id="about" class="card">
+<h1>Hello! I am Kristel P. Arances</h1>
+<p>I am Kristel P. Arances, a 17-year-old Grade 12 student who dreams of growing into a responsible and resilient person.</p>
+<h2>My Pictures</h2>
+<div class="pics">
+<img src="16.jpg" alt="About Pic 1">
+<img src="11.jpg" alt="About Pic 2">
+<img src="12.jpg" alt="About Pic 3">
+<img src="13.jpg" alt="About Pic 4">
+<img src="14.jpg" alt="About Pic 5">
+<img src="15.jpg" alt="About Pic 6">
+</div>
+
+<h2>My Goals</h2>
+<p>My goal is to face challenges with courage, learn from every experience, and always strive to be the best version of myself. Finishing school is just the first step in building a future filled with opportunities, happiness, and personal growth.</p>
+
+<h2>My Motto</h2>
+<p class="motto">"Paningkamot lang pirmi, never stop dreaming!"</p>
+</div>
+
+<!-- FAMILY -->
+<div id="family" class="card" style="display:none;">
+<h1>My Family</h1>
+<p>Our family may be small, but it is full of love, laughter, and support. My parents, Marivic P.M. Arances and Jerson Arances, have always guided and inspired me to work hard and follow my dreams. My sister, Kristine Arances, a dedicated college student, motivates me every day to stay focused and strive for success. Together, we share memories and moments that remind us that happiness is found in simple joys and in being there for each other.</p>
+
+<h2>Family Pictures</h2>
+<div class="pics">
+<img src="FAM3.jpg" alt="Family Group 1">
+<img src="FAM2.jpg" alt="Family Group 2">
+<img src="FAM1.jpg" alt="Family Individual 1">
+<img src="FAM4.jpg" alt="Family Individual 2">
+</div>
+</div>
+
+<!-- HOUSE & PETS -->
+<div id="house" class="card" style="display:none;">
+<h1>My House & Pets</h1>
+<div class="pics">
+<img src="H1.jpg" alt="House Pic 1">
+<img src="H2.jpg" alt="House Pic 2">
+</div>
+<p>Our home may be simple, but it is filled with love, laughter, and happiness. We don’t need luxury to feel rich — every corner of our house is a place where memories are made, where we support each other, and where joy is found in the little things. It reminds me that true happiness comes not from wealth, but from love, togetherness, and appreciating what we have.</p>
+
+
+<h2>House Address & Location</h2>
+<div class="img-box" style="border:2px dashed #555;padding:40px;text-align:center;color:#777;margin-bottom:20px;">
+  <img src="MAP.jpg" alt="House Location Picture" style="width:100%;border-radius:10px;">
+</div>
+<p>This is our home, nestled here in the mountains where life is simple but full of joy. Surrounded by nature, every day brings peace, laughter, and happiness. We may not have much, but we are rich in love, family, and the memories we create together.</p>
+
+<h2>My Pets</h2>
+<p>I don’t have pictures of my pets yet, but I love them all dearly. Each one brings joy, laughter, and warmth into our home. From Jappy and Fluffy to our four cats, they are an important part of our family, and every day with them is full of happiness and playful moments.</p>
+<ul class="pets-list">
+  <li>Jappy (Dog)</li>
+  <li>Fluffy (Dog)</li>
+  <li>Cat 1</li>
+  <li>Cat 2</li>
+  <li>Cat 3</li>
+  <li>Cat 4</li>
+</ul>
+
+
+</div>
+
+<footer>Kristel P. Arances</footer>
+
+<script>
+function showPage(pageId){
+  document.getElementById('about').style.display='none';
+  document.getElementById('family').style.display='none';
+  document.getElementById('house').style.display='none';
+  document.getElementById(pageId).style.display='block';
+}
+</script>
+
+</body>
+</html>
